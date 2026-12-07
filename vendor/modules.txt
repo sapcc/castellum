@@ -111,7 +111,7 @@ github.com/rs/cors/internal
 github.com/sapcc/go-api-declarations/bininfo
 github.com/sapcc/go-api-declarations/cadf
 github.com/sapcc/go-api-declarations/castellum
-# github.com/sapcc/go-bits v0.0.0-20261203170234-1369d8cfc216
+# github.com/sapcc/go-bits v0.0.0-20261207105343-eebd8c4cbfc2
 ## explicit; go 1.27
 github.com/sapcc/go-bits/audittools
 github.com/sapcc/go-bits/easypg
@@ -135,7 +135,7 @@ github.com/sapcc/go-bits/regexpext
 github.com/sapcc/go-bits/respondwith
 github.com/sapcc/go-bits/sqlext
 github.com/sapcc/go-bits/syncext
-# go.xyrillian.de/gg v1.21.0
+# go.xyrillian.de/gg v1.22.0
 ## explicit; go 1.27
 go.xyrillian.de/gg/assert
 go.xyrillian.de/gg/errext
