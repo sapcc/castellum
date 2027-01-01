@@ -8,11 +8,11 @@ require (
 	github.com/gorilla/mux v1.8.1
 	github.com/lib/pq v1.12.3
 	github.com/prometheus/client_golang v1.25.0
-	github.com/prometheus/common v0.74.0
+	github.com/prometheus/common v0.75.0
 	github.com/rs/cors v1.11.1
 	github.com/sapcc/go-api-declarations v1.25.1
 	github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063
-	go.xyrillian.de/gg v1.22.0
+	go.xyrillian.de/gg v1.23.0
 )
 
 require (
